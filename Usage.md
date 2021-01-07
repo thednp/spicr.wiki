@@ -1,4 +1,3 @@
-# Browser Usage
 Download the [latest package](https://github.com/thednp/spicr/archive/master.zip). unpack and inspect the contents. You need to copy the `spicr.js` and `spicr.css` or their minified variations to your app `assets` folders as follows.
 Link the required CSS in your document `<head>` tag
 ```html
