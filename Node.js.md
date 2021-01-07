@@ -1,4 +1,3 @@
-# Node
 ```javascript
 // get and store it
 var KUTE = require("kute.js");
