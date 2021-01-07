@@ -1,4 +1,3 @@
-# NPM
 You can install Spicr via NPM:
 
 ```
