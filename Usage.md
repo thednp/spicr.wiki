@@ -10,7 +10,7 @@ Link the required JS in your document  `<body>` tag, though it should work in th
 ```
 
 Initiate the function for your elements at the end of your `<body>` tag
-```javascript
+```html
 <script>
 var myMenu = new Spicr('selector');
 </script>
@@ -18,7 +18,7 @@ var myMenu = new Spicr('selector');
 
 A minimalistic markup example:
 
-```markup
+```html
 <div id="mySpicr" class="spicr spicr-slider">
   <!-- pages navigation -->
   <ol class="spicr-pages">
@@ -46,7 +46,7 @@ A minimalistic markup example:
 
 Alternatively you can use a carousel-like markup:
 
-```markup
+```html
 <div id="mySpicr" class="spicr spicr-carousel" data-duration="700" data-move="x:150" data-easing="easingExponentialOut" data-interval="5000">
   <!-- pages navigation -->
   <ol class="spicr-pages">
