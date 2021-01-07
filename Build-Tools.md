@@ -1,4 +1,3 @@
-# Build Tools
 You have 3 build tools for building custom builds
 
 * `$ npm run build` - to compile and minify the ES6/ES7 source **spicr** and **spicr.min.js**
