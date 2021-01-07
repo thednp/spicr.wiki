@@ -1,4 +1,3 @@
-# ES6+
 ```javascript
 import Spicr from 'spicr'
 
